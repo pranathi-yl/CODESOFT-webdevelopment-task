@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Microsoft CEO Landing Page</title>
+    <link rel="stylesheet" href="style2.css" />
+</head>
+<body>
+    <header>
+        <h1>Microsoft CEO</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#vision">Vision</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="about" class="content-section">
+        <h2>About Satya Nadella</h2>
+        <div class="columns">
+            <div class="column image-column">
+                <img src="images/satya.jpg" alt="Satya Nadella" />
+            </div>
+            <div class="column text-column">
+                <p>
+                    Satya Nadella is the Chairman and CEO of Microsoft, known for leading
+                    the company's transformation and focus on cloud computing. Under his leadership,
+                    Microsoft has become one of the most valuable companies in the world.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="vision" class="content-section">
+        <h2>Vision and Leadership</h2>
+        <p>
+            Satya Nadella emphasizes innovation, culture change, and digital transformation to drive Microsoft's mission to empower every person and organization on the planet to achieve more.
+        </p>
+    </section>
+
+    <footer id="contact">
+        <h3>Contact Information</h3>
+        <p>Email: ceo@microsoft.com</p>
+        <p>Follow on Twitter: <a href="https://twitter.com/satyanadella" target="_blank">@satyanadella</a></p>
+    </footer>
+</body>
+</html>
